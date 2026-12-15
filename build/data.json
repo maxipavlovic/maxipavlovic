@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "github_since": "2014",
   "agent_eye": {
     "version": "0.5.0"
   },
   "pypi": {
-    "django-rql": 8182,
-    "django-cqrs": 4686
+    "django-rql": 6937,
+    "django-cqrs": 5010
   }
 }
